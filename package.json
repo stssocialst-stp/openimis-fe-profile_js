@@ -49,6 +49,6 @@
     "dist"
   ],
   "dependencies": {
-    "react-window": "~1.8.10"
+    "react-window": "1.8.10"
   }
 }
