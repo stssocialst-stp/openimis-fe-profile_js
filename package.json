@@ -1,9 +1,15 @@
 {
-  "name": "@openimis/fe-profile",
+  "name": "@stssocialst-stp/fe-profile",
   "version": "1.4.0",
   "license": "AGPL-3.0-only",
   "description": "openIMIS Frontend Profile reference module",
-  "repository": "openimis/openimis-fe-profile_js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stssocialst-stp/openimis-fe-profile_js"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
   "main": "dist/index.js",
   "module": "dist/index.es.js",
   "engines": {
@@ -43,6 +49,6 @@
     "dist"
   ],
   "dependencies": {
-    "react-window": "^1.8.8"
+    "react-window": "~1.8.10"
   }
 }

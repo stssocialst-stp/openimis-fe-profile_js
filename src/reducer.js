@@ -1,4 +1,4 @@
-import { formatGraphQLError, formatServerError } from "@openimis/fe-core";
+import { formatGraphQLError, formatServerError } from "@stssocialst-stp/fe-core";
 
 export function reducer(
   state = {

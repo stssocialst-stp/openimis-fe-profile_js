@@ -7,7 +7,7 @@ import {
   useModulesManager,
   TextInput,
   useAuthentication,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 
 const useStyles = makeStyles((theme) => ({
   page: theme.page,

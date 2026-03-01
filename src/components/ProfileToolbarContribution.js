@@ -4,7 +4,7 @@ import { AccountCircle, Fingerprint, InsertEmoticon } from "@material-ui/icons";
 import {
   formatMessage,
   withModulesManager
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 import ListItemIcon from "@material-ui/core/ListItemIcon";
 import ListItemText from "@material-ui/core/ListItemText";
 import {

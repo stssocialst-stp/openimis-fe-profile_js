@@ -1,4 +1,4 @@
-import { formatQuery, graphql } from "@openimis/fe-core";
+import { formatQuery, graphql } from "@stssocialst-stp/fe-core";
 const ROLE_FULL_PROJECTION = () => [
   "username",
   "otherNames",

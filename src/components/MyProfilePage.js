@@ -19,7 +19,7 @@ import {
   FormattedMessage,
   ProgressOrError,
   ControlledField,
-} from "@openimis/fe-core";
+} from "@stssocialst-stp/fe-core";
 
 import { useDispatch, useSelector } from "react-redux";
 import { fetchRoles } from "../action.js";
