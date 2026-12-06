@@ -19,6 +19,7 @@ import {
   FormattedMessage,
   ProgressOrError,
   ControlledField,
+  PublishedComponent,
 } from "@stssocialst-stp/fe-core";
 
 import { useDispatch, useSelector } from "react-redux";
@@ -164,14 +165,11 @@ const MyProfilePage = (props) => {
               id="language"
               field={
                 <Grid item xs={4} className={classes.item}>
-                  <TextInput
-                    module="profile"
-                    label="language"
-                    name="language"
-                    value={user?.iUser?.language?.name}
-                    variant="outlined"
-                    readOnly={true}
-                  />
+                  <Typography variant="caption" display="block">
+                    <FormattedMessage module="profile" id="language" />
+                  </Typography>
+                  {/* Editable: changes the user's own language (changeUserLanguage) without reloading */}
+                  <PublishedComponent pubRef="core.LanguageQuickPicker" />
                 </Grid>
               }
             />
